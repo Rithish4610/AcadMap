@@ -7,6 +7,8 @@ import { colleges } from '../lib/mock/data';
 import { ShieldCheck, Sparkles, Users } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
 
+export const dynamic = 'force-dynamic';
+
 const featured = colleges.slice(0, 3);
 
 export default function HomePage() {
