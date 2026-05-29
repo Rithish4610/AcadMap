@@ -1,3 +1,5 @@
+'use client';
+
 import Link from 'next/link';
 import { CollegeCard } from '../components/college/CollegeCard';
 import { Navbar } from '../components/nav/Navbar';
